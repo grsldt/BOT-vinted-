@@ -1,0 +1,197 @@
+global:
+  default_interval: 15   # 15 secondes entre 2 scans par recherche
+
+searches:
+  # -------- N I K E  /  T E C H F L E E C E --------
+  # - name: "Nike - Tech Fleece"
+  #   webhook_url: "https://discordapp.com/api/webhooks/1447608797815378051/X4YI-tl9PLi_jYUtcXwpP4g_0DRFPWOn6iJQRSqT3erD77e59RWNYb3MT5tx9-aXkFED"
+  #   url: "https://www.vinted.fr/vetements?search_text=nike+tech+fleece"
+  #   interval: 15
+  #   min_price: 0
+  #   max_price: 200
+  #   must_include: []
+  #   must_exclude: []
+  #   sizes: []
+  #   preferred_keywords: ["ensemble", "set"]
+
+  # - name: "Nike - TN requin"
+  #   webhook_url: "https://discordapp.com/api/webhooks/1447608797815378051/X4YI-tl9PLi_jYUtcXwpP4g_0DRFPWOn6iJQRSqT3erD77e59RWNYb3MT5tx9-aXkFED"
+  #   url: "https://www.vinted.fr/vetements?search_text=nike+tn"
+  #   interval: 20
+  #   min_price: 0
+  #   max_price: 250
+  #   must_include: []
+  #   must_exclude: []
+  #   sizes: []
+  #   preferred_keywords: ["olive", "triple black", "hyper blue"]
+
+  # - name: "Nike - Jordan 4"
+  #   webhook_url: "https://discordapp.com/api/webhooks/1447608797815378051/X4YI-tl9PLi_jYUtcXwpP4g_0DRFPWOn6iJQRSqT3erD77e59RWNYb3MT5tx9-aXkFED"
+  #   url: "https://www.vinted.fr/vetements?search_text=jordan+4"
+  #   interval: 20
+  #   min_price: 0
+  #   max_price: 400
+  #   must_include: []
+  #   must_exclude: ["fake", "réplique"]
+  #   sizes: []
+  #   preferred_keywords: ["black cat", "military", "fire red"]
+
+  # - name: "Nike - Dunks"
+  #   webhook_url: "https://discordapp.com/api/webhooks/1447608797815378051/X4YI-tl9PLi_jYUtcXwpP4g_0DRFPWOn6iJQRSqT3erD77e59RWNYb3MT5tx9-aXkFED"
+  #   url: "https://www.vinted.fr/vetements?search_text=nike+dunk"
+  #   interval: 20
+  #   min_price: 0
+  #   max_price: 300
+  #   must_include: []
+  #   must_exclude: []
+  #   sizes: []
+  #   preferred_keywords: ["low", "sb", "panda"]
+
+  # -------- A D I D A S  S A M B A / C A M P U S --------
+  - name: "Adidas - Samba"
+    webhook_url: "https://discordapp.com/api/webhooks/1447597638680711312/6EgDtGXaj7hcZaR1KhsgsFLc5YVznNKO9b-APS7D4UcohaePkcpdWvVBudbUNzlVOY3k"
+    url: "https://www.vinted.fr/vetements?search_text=adidas+samba"
+    interval: 20
+    min_price: 0
+    max_price: 200
+    must_include: []
+    must_exclude: ["copie", "fake"]
+    sizes: []
+    preferred_keywords: ["og", "made in", "vegan"]
+
+  - name: "Adidas - Campus 00s"
+    webhook_url: "https://discordapp.com/api/webhooks/1447597638680711312/6EgDtGXaj7hcZaR1KhsgsFLc5YVznNKO9b-APS7D4UcohaePkcpdWvVBudbUNzlVOY3k"
+    url: "https://www.vinted.fr/vetements?search_text=adidas+campus+00s"
+    interval: 20
+    min_price: 0
+    max_price: 250
+    must_include: []
+    must_exclude: []
+    sizes: []
+    preferred_keywords: ["green", "pink", "core black"]
+
+  # -------- N E W  B A L A N C E --------
+  - name: "New Balance - 2002R"
+    webhook_url: "https://discordapp.com/api/webhooks/1447598162654134312/XBJjSzyiyaBSWJ8vOBBtTNP3tmO_WcomCBf-vp1DVGyEs0cAWYboqmKAqC4MpD6XpPrZ"
+    url: "https://www.vinted.fr/vetements?search_text=new+balance+2002r"
+    interval: 20
+    min_price: 0
+    max_price: 280
+    must_include: []
+    must_exclude: []
+    sizes: []
+    preferred_keywords: ["protection pack", "rain cloud"]
+
+  - name: "New Balance - 550"
+    webhook_url: "https://discordapp.com/api/webhooks/1447598162654134312/XBJjSzyiyaBSWJ8vOBBtTNP3tmO_WcomCBf-vp1DVGyEs0cAWYboqmKAqC4MpD6XpPrZ"
+    url: "https://www.vinted.fr/vetements?search_text=new+balance+550"
+    interval: 20
+    min_price: 0
+    max_price: 260
+    must_include: ["550"]
+    must_exclude: []
+    sizes: []
+    preferred_keywords: ["white", "navy", "green"]
+
+  # -------- C A R H A R T T --------
+  - name: "Carhartt - cargos / pants"
+    webhook_url: "https://discordapp.com/api/webhooks/1447016509326233691/pVf0y6QQzC47mcA-eT2-rAv4JBUtVFLwMkd7sAGmQOWqSSiFRPVPRXo0UN7CZi7NKGnw"
+    url: "https://www.vinted.fr/vetements?search_text=carhartt+pantalon"
+    interval: 15
+    min_price: 0
+    max_price: 200
+    must_include: []
+    must_exclude: []   # si tu veux
+    sizes: []
+    preferred_keywords: ["double knee", "work pant"]
+
+  - name: "Carhartt - vestes"
+    webhook_url: "https://discordapp.com/api/webhooks/1447016509326233691/pVf0y6QQzC47mcA-eT2-rAv4JBUtVFLwMkd7sAGmQOWqSSiFRPVPRXo0UN7CZi7NKGnw"
+    url: "https://www.vinted.fr/vetements?search_text=carhartt+veste"
+    interval: 15
+    min_price: 0
+    max_price: 250
+    must_include: []
+    must_exclude: []
+    sizes: []
+    preferred_keywords: ["detroit", "active", "duck"]
+
+  # -------- R A L P H  L A U R E N --------
+  - name: "Ralph Lauren - pulls"
+    webhook_url: "https://discordapp.com/api/webhooks/1447015851810099341/dk5Y6abDjmJzdeeuTOf12-oyBGPBiapWP9wJsglC8wKyle4QyvX5j0Zpias21j9S-eB4"
+    url: "https://www.vinted.fr/vetements?search_text=ralph+lauren+pull"
+    interval: 10
+    min_price: 0
+    max_price: 150
+    must_include: []
+    must_exclude: []
+    sizes: []
+    preferred_keywords: ["cable knit", "laine", "merino"]
+
+  - name: "Ralph Lauren - chemises oxford"
+    webhook_url: "https://discordapp.com/api/webhooks/1447015851810099341/dk5Y6abDjmJzdeeuTOf12-oyBGPBiapWP9wJsglC8wKyle4QyvX5j0Zpias21j9S-eB4"
+    url: "https://www.vinted.fr/vetements?search_text=ralph+lauren+chemise+oxford"
+    interval: 15
+    min_price: 0
+    max_price: 120
+    must_include: []
+    must_exclude: []
+    sizes: []
+    preferred_keywords: ["oxford", "custom fit", "slim fit"]
+
+  # -------- D E N I M  /  J E A N S --------
+  - name: "Levi's - 501"
+    webhook_url: "https://discordapp.com/api/webhooks/1447016432276738208/XjwxboC2hXj0GUAJ245iEj6TKXlU0Rv6ahop3ljPn59tiRMHhPO_WJzUjrJ1SvtaCExl"
+    url: "https://www.vinted.fr/vetements?search_text=levis+501+jean"
+    interval: 15
+    min_price: 0
+    max_price: 120
+    must_include: []
+    must_exclude: []
+    sizes: []
+    preferred_keywords: ["made in usa", "big e", "orange tab"]
+
+  - name: "Levi's - 550 / loose fit"
+    webhook_url: "https://discordapp.com/api/webhooks/1447016432276738208/XjwxboC2hXj0GUAJ245iEj6TKXlU0Rv6ahop3ljPn59tiRMHhPO_WJzUjrJ1SvtaCExl"
+    url: "https://www.vinted.fr/vetements?search_text=levis+550+jean"
+    interval: 20
+    min_price: 0
+    max_price: 130
+    must_include: []
+    must_exclude: []
+    sizes: []
+    preferred_keywords: ["vintage", "loose", "baggy"]
+
+  # -------- S T R E E T W E A R / L U X E --------
+  - name: "Supreme - box logo"
+    webhook_url: "https://discordapp.com/api/webhooks/1447598647171612865/gnkkRI5Ljh38pdnyBDmivNYlc86T04n0rBNN3TmoffVUtOgTx6n1hmdFokvmYxSmIZk_"
+    url: "https://www.vinted.fr/vetements?search_text=supreme+box+logo"
+    interval: 25
+    min_price: 0
+    max_price: 600
+    must_include: []
+    must_exclude: ["fake", "réplique"]
+    sizes: []
+    preferred_keywords: ["hoodie", "crewneck", "tee"]
+
+  - name: "Stüssy - hoodies"
+    webhook_url: "https://discordapp.com/api/webhooks/1447598784841257211/SPjbLXN6rstOUHk1LxPtaBD6RG0Zo2tkRTWKd_JIfzNemYOCzhSVz_FqZJMmSUktLDJo"
+    url: "https://www.vinted.fr/vetements?search_text=stussy+hoodie"
+    interval: 20
+    min_price: 0
+    max_price: 250
+    must_include: []
+    must_exclude: []
+    sizes: []
+    preferred_keywords: ["stock logo", "8-ball"]
+
+  - name: "Stone Island - vestes"
+    webhook_url: "https://discordapp.com/api/webhooks/1447598919910424766/xk7-lHdkO7Y0-62dz0a3JhrlTvLiw5HUDRyYygm3m-ggPwKll8D7-EfDrlvlDMzpk1LJ"
+    url: "https://www.vinted.fr/vetements?search_text=stone+island+veste"
+    interval: 30
+    min_price: 0
+    max_price: 600
+    must_include: []
+    must_exclude: ["fake", "réplique"]
+    sizes: []
+    preferred_keywords: ["shadow project", "ghost", "soft shell"]
